@@ -1,0 +1,173 @@
+.about-section {
+
+  background: #111111;
+
+  position: relative;
+
+}
+
+/* SECTION HEADING */
+.about-heading {
+
+  text-align: center;
+
+  margin-bottom: 80px;
+
+}
+
+.about-heading h2 {
+
+  font-size: 3rem;
+  font-weight: 700;
+
+}
+
+.about-heading h2 span {
+  color: #ff6b00;
+}
+
+.about-heading p {
+
+  margin-top: 20px;
+
+  color: #a0a0a0;
+
+  max-width: 700px;
+
+  margin-left: auto;
+  margin-right: auto;
+
+  line-height: 1.8;
+
+}
+
+/* LEFT SIDE */
+.about-title {
+
+  font-size: 2.2rem;
+  font-weight: 700;
+
+  line-height: 1.4;
+
+}
+
+.about-text {
+
+  margin-top: 25px;
+
+  color: #a0a0a0;
+
+  line-height: 1.9;
+
+  font-size: 1rem;
+
+}
+
+/* RIGHT SIDE */
+.about-cards {
+
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 25px;
+
+}
+
+/* CARD */
+.about-card {
+
+  background: rgba(255, 255, 255, 0.03);
+
+  border: 1px solid rgba(255, 107, 0, 0.12);
+
+  backdrop-filter: blur(10px);
+
+  border-radius: 20px;
+
+  padding: 30px;
+
+  transition: 0.4s ease;
+
+}
+
+/* HOVER EFFECT */
+.about-card:hover {
+
+  transform: translateY(-10px);
+
+  border-color: rgba(255, 107, 0, 0.5);
+
+  box-shadow:
+    0 10px 30px rgba(0, 0, 0, 0.3),
+    0 0 20px rgba(255, 107, 0, 0.15);
+
+}
+
+/* ICON */
+.about-icon {
+
+  font-size: 2.5rem;
+
+  color: #ff6b00;
+
+  margin-bottom: 20px;
+
+}
+
+/* CARD TITLE */
+.about-card h4 {
+
+  font-size: 1.3rem;
+
+  margin-bottom: 15px;
+
+}
+
+/* CARD TEXT */
+.about-card p {
+
+  color: #a0a0a0;
+
+  line-height: 1.8;
+
+}
+
+/* RESPONSIVE */
+@media (max-width: 992px) {
+
+  .about-section {
+
+    text-align: center;
+
+  }
+
+  .about-title {
+
+    margin-bottom: 30px;
+
+  }
+
+  .about-cards {
+
+    margin-top: 50px;
+
+  }
+
+}
+
+@media (max-width: 576px) {
+
+  .about-heading h2 {
+
+    font-size: 2.3rem;
+
+  }
+
+  .about-title {
+
+    font-size: 1.8rem;
+
+  }
+
+}
